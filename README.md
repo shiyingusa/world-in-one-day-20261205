@@ -2,14 +2,9 @@
 
 A one-page newspaper poster summing up world news on **Saturday, 5 December 2026** — built for the [make.fun news-image bounty](https://make.fun/bounty/news-image-20261205).
 
-![Prize pool](https://img.shields.io/badge/prize%20pool-%24100-blue)
-![Places](https://img.shields.io/badge/places-50-green)
-![1st place](https://img.shields.io/badge/1st-%2420-gold)
-![2nd place](https://img.shields.io/badge/2nd-%2412-silver)
-![3rd place](https://img.shields.io/badge/3rd-%246-brown)
-![4th–10th](https://img.shields.io/badge/4th%E2%80%9310th-%242-lightgrey)
-![11th–50th](https://img.shields.io/badge/11th%E2%80%9350th-%241.20-lightgrey)
-![License: MIT](https://img.shields.io/badge/license-MIT-green)
+[![make.fun · news-image-20261205](https://make.fun/badge/news-image-20261205.svg)](https://make.fun/bounty/news-image-20261205?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261205)
+[![rank](https://make.fun/badge/news-image-20261205/shiyingusa/world-in-one-day-20261205/rank.svg)](https://make.fun/bounty/news-image-20261205/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261205)
+[![reward](https://make.fun/badge/news-image-20261205/shiyingusa/world-in-one-day-20261205/reward.svg)](https://make.fun/bounty/news-image-20261205?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261205)
 
 ## The poster
 
